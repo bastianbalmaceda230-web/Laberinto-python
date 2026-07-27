@@ -23,7 +23,7 @@ Generador de laberintos perfectos con animación paso a paso y tres algoritmos d
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/bastianbalmaceda230-web/laberinto.git
+git clone https://github.com/bastianbalmaceda230-web/Laberinto-python.git
 cd laberinto
 
 # Instalar dependencias
