@@ -78,10 +78,6 @@ laberinto/
 └── README.md            # Este archivo
 ```
 
-## 🖼️ Vista previa
-
-*(Agrega aquí una captura de pantalla o GIF animado del laberinto funcionando)*
-
 ## 📄 Licencia
 
 MIT
